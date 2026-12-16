@@ -1,85 +1,31 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&duration=5500&pause=1000&color=A302F7&center=true&vCenter=true&width=700&height=70&lines=Hoohaa!+👋+I'm+Rajat+Disawal;Project+Manager+|+Valnee+Solutions;Building+cool+things+on+GitHub" />
-</h1>
+# Rajat Disawal
 
-<div align="center">
-  <img align="right" width="35%" src="https://github.com/kashewknutt/kashewknutt/blob/main/HelloWorld.gif" />
+I’m a software project manager at Valnee Solutions. I work with non-technical founders to turn product ideas into software and stay close to the engineering through integration, testing, and release.
 
-  <span>About Me</span>
+[Portfolio](https://portfolio-rajatdisawal.vercel.app/traditional) · [LinkedIn](https://linkedin.com/in/rajat-disawal-b1a805215)
 
-  <p>
-    I'm a <b>Deep Learning Researcher</b> with a strong interest in Deep Learning,
-    Data Science, and building real-world GenAI systems.
-    I enjoy integrating chatbots, APIs, and advanced ML pipelines using
-    cost-effective and open-source tools.
-    I currently run a software solutions agency that helps non-tech founders as their tech backbone.
-  </p>
+## Selected work
 
-  <p>
-    Outside tech, I’m deeply into music production, jamming with my guitar and travelling.
-  </p>
-</div>
+### Postpilot
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" />
-</p>
+I fixed a streaming integration issue and merged a contributor’s testing PR. The TypeScript monorepo includes CI for type checks, builds, and browser extension packaging.
 
-<!-- <h2 align="center">Mini Game: AI or Human?</h2>
+[Integration fix](https://github.com/kashewknutt/postpilot/commit/983edf7df6c8def30c2cbc08dd920bf9d15a6b2b) · [Contributor PR](https://github.com/kashewknutt/postpilot/pull/1) · [CI workflow](https://github.com/kashewknutt/postpilot/blob/main/.github/workflows/ci.yml)
 
-<p align="center">
-  <a href="./game/">
-    <img src="./game/svgs/start.svg" width="600" />
-  </a>
-</p>
+### PQC Lab
 
-<p align="center">
-  Click an option to see if you guessed right :P
-  This is a simple recreation of the Turing Experiment: Human or Not?
-</p> -->
+I chose Go and scoped the first experiment to a local ML-KEM-768 exchange. I directed the solo project with Codex assistance for implementation, tests, and benchmarks. The first release includes a quick start, a passing Linux CI run, and raw measurements for all three operations.
 
-<h2 align="center">GitHub Analytics</h2>
+[Release](https://github.com/kashewknutt/pqc-lab/releases/tag/v0.1.0) · [Passing CI run](https://github.com/kashewknutt/pqc-lab/actions/runs/49749870864) · [Benchmark report](https://github.com/kashewknutt/pqc-lab/tree/v0.1.0/results)
 
-<div align="center">
+### HandSynth
 
-<br/>
+I built a browser instrument that maps hand gestures to chords and volume. The project combines MediaPipe hand tracking with Tone.js synthesis.
 
-<img width="48%" src="https://streak-stats.demolab.com/?user=kashewknutt&theme=tokyonight&hide_border=true" />
+[Build commit](https://github.com/kashewknutt/handsynth/commit/39117dc160ae6d01e6863ca1f595a735cab18c16) · [Local setup](https://github.com/kashewknutt/handsynth#development)
 
-<br/><br/>
+### Agent SDK
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kashewknutt&theme=tokyo-night&hide_border=true&area=true&custom_title=Rajat%27s%20Contribution%20Graph" width="98%" alt="Contribution Graph" />
+I contributed to a Python runtime with a shared HTTP control contract, including a change that lets plugins emit events outside an active research run.
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="98%" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h2 align="center">Statistics</h2>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kashewknutt&theme=tokyonight" width="98%" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kashewknutt&theme=tokyonight" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kashewknutt&theme=tokyonight" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kashewknutt&theme=tokyonight" width="32%" />
-
-</div>
-
-<h2 align="center">Connect With Me</h2>
-
-<p align="center">
-  <a href="https://twitter.com/kashewknutt"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/twitter.svg" width="40"/></a>
-  <a href="https://linkedin.com/in/rajat-disawal-b1a805215"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/linked-in-alt.svg" width="40"/></a>
-  <a href="https://kaggle.com/kashewknutt"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/kaggle.svg" width="40"/></a>
-  <a href="https://instagram.com/rajatdisawal"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/instagram.svg" width="40"/></a>
-  <a href="https://www.leetcode.com/kashewknutt"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/leet-code.svg" width="40"/></a>
-  <a href="mailto:kashewknutt@gmail.com"><img src="https://raw.githubusercontent.com/kashewknutt/kashewknutt/main/icons/gmail.svg" width="40"/></a>
-</p>
-
-<!-- updated 2026-07-19 -->
+[Event change](https://github.com/kashewknutt/agent-sdk/commit/610051e507824bd3aaf93a0d5c2207acbb286d68) · [Control tests](https://github.com/kashewknutt/agent-sdk/blob/main/tests/test_control.py)
